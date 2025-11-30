@@ -1,0 +1,105 @@
+{
+  "students": [
+    {
+      "id": "stu_001",
+      "firstName": "Juan",
+      "lastName": "Dela Cruz",
+      "gradeLevel": 10,
+      "email": "juan.delacruz@school.edu",
+      "createdAt": "2025-11-30T00:00:00Z"
+    },
+    {
+      "id": "stu_002",
+      "firstName": "Ana",
+      "lastName": "Reyes",
+      "gradeLevel": 10,
+      "email": "ana.reyes@school.edu",
+      "createdAt": "2025-11-30T00:00:00Z"
+    }
+  ],
+
+  "teachers": [
+    {
+      "id": "tch_001",
+      "firstName": "Maria",
+      "lastName": "Santos",
+      "email": "maria.santos@school.edu",
+      "department": "Science"
+    },
+    {
+      "id": "tch_002",
+      "firstName": "Roberto",
+      "lastName": "Lim",
+      "email": "roberto.lim@school.edu",
+      "department": "Mathematics"
+    }
+  ],
+
+  "subjects": [
+    {
+      "id": "sub_001",
+      "code": "SCI101",
+      "name": "General Science",
+      "units": 3
+    },
+    {
+      "id": "sub_002",
+      "code": "MTH101",
+      "name": "Algebra I",
+      "units": 3
+    }
+  ],
+
+  "classes": [
+    {
+      "id": "cls_001",
+      "subjectId": "sub_001",
+      "teacherId": "tch_001",
+      "section": "10-A",
+      "schoolYear": "2025-2026",
+      "schedule": {
+        "days": ["Mon", "Wed", "Fri"],
+        "timeStart": "09:00",
+        "timeEnd": "10:00",
+        "room": "Lab-1"
+      }
+    },
+    {
+      "id": "cls_002",
+      "subjectId": "sub_002",
+      "teacherId": "tch_002",
+      "section": "10-A",
+      "schoolYear": "2025-2026",
+      "schedule": {
+        "days": ["Tue", "Thu"],
+        "timeStart": "10:30",
+        "timeEnd": "12:00",
+        "room": "Room-204"
+      }
+    }
+  ],
+
+  "enrollments": [
+    {
+      "id": "enr_001",
+      "studentId": "stu_001",
+      "classId": "cls_001",
+      "dateEnrolled": "2025-06-10",
+      "finalGrade": null
+    },
+    {
+      "id": "enr_002",
+      "studentId": "stu_001",
+      "classId": "cls_002",
+      "dateEnrolled": "2025-06-10",
+      "finalGrade": null
+    },
+    {
+      "id": "enr_003",
+      "studentId": "stu_002",
+      "classId": "cls_001",
+      "dateEnrolled": "2025-06-11",
+      "finalGrade": null
+    }
+  ]
+}
